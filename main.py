@@ -15,8 +15,13 @@ LINE = (
 
 
 def main() -> None:
-    assert "\n" not in LINE, "entry must be a single line"
-    assert 1 <= len(LINE) <= 200, f"entry is {len(LINE)} chars, limit is 200"
+    assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
+    assert "\t" not in LINE, "entry must not contain tab characters"
+    assert LINE == LINE.strip(), "entry must not have leading/trailing whitespace"
+    assert LINE.strip(), "entry must not be blank"
+    assert 1 <= len(LINE) <= 200, (
+        f"entry is {len(LINE)} chars, must be between 1 and 200 characters"
+    )
 
     for out_dir in ("/output", os.path.join(os.getcwd(), "output")):
         try:
