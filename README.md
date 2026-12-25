@@ -1,5 +1,7 @@
 # One Line to Get Hired by an AI Boss
 
+[![make.fun competition](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg)](https://make.fun/c/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+
 Entry for the make.fun competition
 `u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637`:
 one line, at most 200 characters, that a job-seeking AI agent would
